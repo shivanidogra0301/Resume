@@ -1,0 +1,335 @@
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+
+% The MIT License (MIT)
+
+%
+
+% Copyright (c) 2021 Jitin Nair
+
+%
+
+% Permission is hereby granted, free of charge, to any person obtaining a copy
+
+% of this software and associated documentation files (the "Software"), to deal
+
+% in the Software without restriction, including without limitation the rights
+
+% to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+
+% copies of the Software, and to permit persons to whom the Software is
+
+% furnished to do so, subject to the following conditions:
+
+%
+
+% THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+
+% IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+
+% FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+
+% AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+
+% LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+
+% OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+
+% THE SOFTWARE.
+
+%
+
+%
+
+%-----------------------------------------------------------------------------------------------------------------------------------------------%
+
+
+
+%----------------------------------------------------------------------------------------
+
+% DOCUMENT DEFINITION
+
+%----------------------------------------------------------------------------------------
+
+
+
+% article class because we want to fully customize the page and not use a cv template
+
+\documentclass[a4paper,12pt]{article}
+
+
+
+%----------------------------------------------------------------------------------------
+
+% FONT
+
+%----------------------------------------------------------------------------------------
+
+
+
+% % fontspec allows you to use TTF/OTF fonts directly
+
+% \usepackage{fontspec}
+
+% \defaultfontfeatures{Ligatures=TeX}
+
+
+
+% % modified for ShareLaTeX use
+
+% \setmainfont[
+
+% SmallCapsFont = Fontin-SmallCaps.otf,
+
+% BoldFont = Fontin-Bold.otf,
+
+% ItalicFont = Fontin-Italic.otf
+
+% ]
+
+% {Fontin.otf}
+
+
+
+%----------------------------------------------------------------------------------------
+
+% PACKAGES
+
+%----------------------------------------------------------------------------------------
+
+\usepackage{url}
+
+\usepackage{parskip}
+
+
+
+%other packages for formatting
+
+\RequirePackage{color}
+
+\RequirePackage{graphicx}
+
+\usepackage[usenames,dvipsnames]{xcolor}
+
+\usepackage[scale=0.9]{geometry}
+
+
+
+%tabularx environment
+
+\usepackage{tabularx}
+
+
+
+%for lists within experience section
+
+\usepackage{enumitem}
+
+
+
+% centered version of 'X' col. type
+
+\newcolumntype{C}{>{\centering\arraybackslash}X} 
+
+
+
+%to prevent spillover of tabular into next pages
+
+\usepackage{supertabular}
+
+\usepackage{tabularx}
+
+\newlength{\fullcollw}
+
+\setlength{\fullcollw}{0.47\textwidth}
+
+
+
+%custom \section
+
+\usepackage{titlesec}
+
+\usepackage{multicol}
+
+\usepackage{multirow}
+
+
+
+%CV Sections inspired by: 
+
+%http://stefano.italians.nl/archives/26
+
+\titleformat{\section}{\Large\scshape\raggedright}{}{0em}{}[\titlerule]
+
+\titlespacing{\section}{0pt}{10pt}{10pt}
+
+
+
+%for publications
+
+\usepackage[style=authoryear,sorting=ynt, maxbibnames=2]{biblatex}
+
+
+
+%Setup hyperref package, and colours for links
+
+\usepackage[unicode, draft=false]{hyperref}
+
+\definecolor{linkcolour}{rgb}{0,0.2,0.6}
+
+\hypersetup{colorlinks,breaklinks,urlcolor=linkcolour,linkcolor=linkcolour}
+
+\addbibresource{citations.bib}
+
+\setlength\bibitemsep{1em}
+
+
+
+%for social icons
+
+\usepackage{fontawesome5}
+
+
+
+%debug page outer frames
+
+%\usepackage{showframe}
+
+
+
+%----------------------------------------------------------------------------------------
+
+% BEGIN DOCUMENT
+
+%----------------------------------------------------------------------------------------
+
+\begin{document}
+
+
+
+% non-numbered pages
+
+\pagestyle{empty} 
+
+
+
+%----------------------------------------------------------------------------------------
+
+% TITLE
+
+%----------------------------------------------------------------------------------------
+
+
+
+% \begin{tabularx}{\linewidth}{ @{}X X@{} }
+
+% \huge{Your Name}\vspace{2pt} & \hfill \emoji{incoming-envelope} email@email.com \\
+
+% \raisebox{-0.05\height}\faGithub\ username \ | \
+
+% \raisebox{-0.00\height}\faLinkedin\ username \ | \ \raisebox{-0.05\height}\faGlobe \ mysite.com  & \hfill \emoji{calling} number
+
+% \end{tabularx}
+
+
+
+\begin{tabularx}{\linewidth}{@{} C @{}}
+
+\Huge{Shivani Dogra} \\[7.5pt]
+\href{https://github.com/shivanidogra0301}{\raisebox{-0.05\height}\faGithub\ github} \ $|$
+\href{https://www.linkedin.com/in/shivanidogra/}{\raisebox{-0.05\height}\faLinkedin\ linkedin} \ $|$
+\href{https://shivanidogra.netlify.app/}{\raisebox{-0.05\height}\faGlobe \ portfolio} \ $|$
+\href{mailto:shivanidogra789@gmail.com}{\raisebox{-0.05\height}\faEnvelope \ shivanidogra789@gmail.com} \ $|$
+\href{tel:+919718852177}{\raisebox{-0.05\height}\faMobile \ +91-9718852177} \\
+\end{tabularx}
+
+
+
+%----------------------------------------------------------------------------------------
+
+% EXPERIENCE SECTIONS
+
+%----------------------------------------------------------------------------------------
+
+
+
+%Interests/ Keywords/ Summary
+
+\section{Summary}
+
+Performance-driven Software Developer with 3.5+ years of experience at Goldman Sachs, specializing in high-scale backend architecture and cloud-native solutions. Expert in Java, Spring Boot, and AWS, with a proven track record of modernizing legacy systems and building developer tools that reduce infrastructure boilerplate by 80 percent. Experienced in engineering secure, enterprise-grade features for a global customer base of 1M+ users.
+
+
+
+%Experience
+
+\section{Work Experience}
+
+
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{Goldman Sachs | Senior Software Developer} & \hfill Jan 2021 -- Present \\[3.75pt]
+\multicolumn{2}{@{}X@{}}{
+\begin{minipage}[t]{\linewidth}
+\begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=3pt]
+    \item [--] \textbf{Infrastructure Innovation \& Scalability:} Designed a custom \textbf{IaC library} on top of \textbf{AWS CDK}, reducing the template by \textbf{80\%}. Managed lifecycle from MVP to department-wide adoption.
+    \item[--] \textbf{Strategic AWS Migration:} Spearheaded end-to-end migration of on-prem services to \textbf{AWS}; independently executed POCs and deployed services supporting \textbf{1M+ users}.
+    \item[--] \textbf{Enterprise Identity \& Security:} Engineered a high-complexity \textbf{SSO authentication feature}, implementing custom onboarding logic for \textbf{150+ global institutional partners}.
+    \item[--] \textbf{Cloud Data Engineering:} Orchestrated migration of massive vendor datasets to \textbf{Snowflake}, establishing standardized ETL templates that eliminated cross-team silos.
+    \item[--] \textbf{System Modernization:} Directed transition of legacy \textbf{C\# microservices to Java/Spring Boot}, optimizing performance and reducing technical debt across core platforms systems.
+\end{itemize}
+\end{minipage}
+}
+\end{tabularx}
+
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\textbf{Josh Technology Group | Software Developer Intern} & \hfill Sept 2021 - June 2022 \\[3.75pt]
+\multicolumn{2}{@{}X@{}}{
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=3pt]
+    \item[--] \textbf{Serverless Backend Development:} Built scalable services for ``Group Nexus'' using \textbf{Python} and \textbf{Flask}, deployed via \textbf{GCP (Cloud Run/Functions)}.
+    \item[--] \textbf{Search Optimization:} Integrated \textbf{Apache Solr} for high-speed indexing, improving retrieval latency by \textbf{35\%} and enhancing user engagement.
+\end{itemize}
+\end{minipage}
+}
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+% EDUCATION
+%----------------------------------------------------------------------------------------
+
+\section{Education}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+2018 - 2022 & Bachelor's Degree at \textbf{Maharaja Surajmal Institute of technology} \hfill (GPA: 9.1/10) \\
+\end{tabularx}
+
+%----------------------------------------------------------------------------------------
+% SKILLS
+%----------------------------------------------------------------------------------------
+
+\section{Skills}
+\begin{tabularx}{\linewidth}{@{}l X@{}}
+\textbf{Cloud \& DevOps} &  \normalsize{AWS (CDK, SDK, Lambda, S3, EC2), Snowflake, Google Cloud Platform (GCP), Docker, Git.}\\
+\textbf{Languages \& Backend}  &  \normalsize{Java (Expert), Spring Boot, TypeScript, Python, C\#, SQL, Microservices, REST APIs.}\\  
+\textbf{Frontend \& Tools}  &  \normalsize{React, Apache Solr, Maven, JIRA, HTML/CSS, CI/CD Pipelines.}\\  
+\end{tabularx}
+
+
+
+%----------------------------------------------------------------------------------------
+% ACHIEVEMENTS
+%----------------------------------------------------------------------------------------
+
+
+\section{Achievements}
+\begin{tabularx}{\linewidth}{ @{}l r@{} }
+\multicolumn{2}{@{}X@{}}{
+\begin{minipage}[t]{\linewidth}
+    \begin{itemize}[nosep,after=\strut, leftmargin=1em, itemsep=3pt]
+        \item[--] \textbf{Global Code Jam to I/O for Women (2021):} Secured a global rank within the \textbf{top 1000 (Top 5\%)} in the competitive programming challenge hosted by Google.
+        \item[--] \textbf{LeetCode Proficiency:} Recognized as a \textbf{3-Star coder}; successfully solved over \textbf{400+ problems} focusing on advanced Data Structures and Algorithms (DSA).
+    \end{itemize}
+\end{minipage}
+}
+\end{tabularx}
+\vfill
+\end{document}
